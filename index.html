@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Настю, будь моєю Валентинкою ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      text-align: center;
+    }
+    h1 {
+      font-size: 26px;
+      color: #fff;
+      margin-bottom: 25px;
+      padding: 0 10px;
+    }
+    p {
+      color: #fff;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    button {
+      font-size: 20px;
+      padding: 12px 28px;
+      margin: 10px;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+    }
+    #yes {
+      background: #4caf50;
+      color: white;
+    }
+    #no {
+      background: #f44336;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Настю, будеш моєю Валентинкою? 💖</h1>
+  <p>Я обіцяю багато любові, тепла і поцілунків 😘</p>
+
+  <button id="yes" onclick="accept()">Так 💕</button>
+  <button id="no">Ні 🙈</button>
+
+  <script>
+    const no = document.getElementById("no");
+
+    no.addEventListener("mouseover", move);
+    no.addEventListener("touchstart", move);
+
+    function move() {
+      no.style.left = Math.random() * 80 + "vw";
+      no.style.top = Math.random() * 80 + "vh";
+    }
+
+    function accept() {
+      document.body.innerHTML = `
+        <h1>Урааа! ❤️</h1>
+        <p>Я найщасливіший, бо ти сказала «ТАК» 🥰</p>
+        <p>Люблю тебе, Настю 💋</p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
